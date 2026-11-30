@@ -31,6 +31,7 @@
 - [[Logs/2026-11-17]] - lessons paused for her trip; restart left to her own word
 - [[Logs/2026-11-24]] - Japan shopping list captured in the vault
 - [[Logs/2026-11-25]] - Japan shopping list extended with Haori and a water bottle
+- [[Logs/2026-11-30]] - gift plan for the Japan trip captured, with the three bag assignments
 
 ## Tasks
 
@@ -56,6 +57,7 @@
 - [[Knowledge/Hermes masterclass - course map]] - the 10-module Hermes Agent Masterclass, the order Mai follows it in, and a one-line glossary of the terms she meets in the videos
 - [[Knowledge/Lessons - Hermes masterclass]] - full text of each daily AI lesson, newest first, kept apart from the chat (maintained by the 10:00 lesson job)
 - [[Knowledge/Japan shopping list]] - Mai's Japan shopping list, now eighteen items: what she dictated plus the medicines and supplements added on 2026-11-25
+- [[Knowledge/Gifts and bags - Japan trip]] - who gets which gift, and the three bags the gift sets travel in
 
 ## Bases
 
