@@ -34,6 +34,7 @@ Navigation hub for the `mai-vault` Obsidian vault, initialized 2026-10-15. It ca
 - [[Logs/2026-11-24]] - Japan shopping list captured
 - [[Logs/2026-11-25]] - shopping list extended (Haori, water bottle)
 - [[Logs/2026-11-30]] - gift plan captured (recipients and bags)
+- [[Logs/2026-12-03]] - VND→RUB quote set at 80.5 ₽/26,000 VND
 
 ## Bases (live views)
 

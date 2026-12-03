@@ -32,6 +32,7 @@
 - [[Logs/2026-11-24]] - Japan shopping list captured in the vault
 - [[Logs/2026-11-25]] - Japan shopping list extended with Haori and a water bottle
 - [[Logs/2026-11-30]] - gift plan for the Japan trip captured, with the three bag assignments
+- [[Logs/2026-12-03]] - VND-to-RUB quote fixed at 80.5 ₽ per 26,000 VND for a client
 
 ## Tasks
 
