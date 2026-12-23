@@ -33,6 +33,7 @@
 - [[Logs/2026-11-25]] - Japan shopping list extended with Haori and a water bottle
 - [[Logs/2026-11-30]] - gift plan for the Japan trip captured, with the three bag assignments
 - [[Logs/2026-12-03]] - VND-to-RUB quote fixed at 80.5 ₽ per 26,000 VND for a client
+- [[Logs/2026-12-23]] - two immigration procedure records saved: NA9 visa-exemption certificate (mã 26279) and its 6-month extension (mã 26248)
 
 ## Tasks
 
@@ -59,6 +60,8 @@
 - [[Knowledge/Lessons - Hermes masterclass]] - full text of each daily AI lesson, newest first, kept apart from the chat (maintained by the 10:00 lesson job)
 - [[Knowledge/Japan shopping list]] - Mai's Japan shopping list, now eighteen items: what she dictated plus the medicines and supplements added on 2026-11-25
 - [[Knowledge/Gifts and bags - Japan trip]] - who gets which gift, and the three bags the gift sets travel in
+- [[Knowledge/TTHC 26279 - Cap giay mien thi thuc NA9]] - official portal record for the 5-year visa-exemption certificate (form NA9) for spouses of Vietnamese citizens: documents, counters, 5 working days, legal basis
+- [[Knowledge/TTHC 26248 - Gia han tam tru cho nguoi co giay mien thi thuc]] - official record for extending residence of a NA9 holder: up to 6 months, 10 USD, 5 working days
 
 ## Bases
 

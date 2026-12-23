@@ -15,6 +15,8 @@ Navigation hub for the `mai-vault` Obsidian vault, initialized 2026-10-15. It ca
 - [[_CLAUDE.md]] - operating manual for this vault (read first)
 - [[index]] - catalog of every page, grouped by folder
 - [[Knowledge/Japan shopping list]] - her live Japan shopping list (18 items: cosmetics, clothes, medicines)
+- [[Knowledge/TTHC 26279 - Cap giay mien thi thuc NA9]] - official record: NA9 visa-exemption certificate for spouses of Vietnamese citizens
+- [[Knowledge/TTHC 26248 - Gia han tam tru cho nguoi co giay mien thi thuc]] - official record: extending a NA9 holder's residence up to 6 months
 - [[log]] - how the operation log works; entries live in `Logs/YYYY-MM-DD.md`
 - [[Logs/2026-10-15]] - this vault's initialization entry
 - [[Logs/2026-10-16]] - visual formatting rules (A-G) added and applied to three existing notes
@@ -35,6 +37,7 @@ Navigation hub for the `mai-vault` Obsidian vault, initialized 2026-10-15. It ca
 - [[Logs/2026-11-25]] - shopping list extended (Haori, water bottle)
 - [[Logs/2026-11-30]] - gift plan captured (recipients and bags)
 - [[Logs/2026-12-03]] - VND→RUB quote set at 80.5 ₽/26,000 VND
+- [[Logs/2026-12-23]] - NA9 visa-exemption records saved (mã 26279, mã 26248)
 
 ## Bases (live views)
 
