@@ -1,5 +1,5 @@
 ---
-date: 2026-12-24
+date: 2026-12-25
 type: note
 tags:
   - finance
@@ -28,6 +28,7 @@ never estimated.
 
 | Date | CBR USD/RUB | MOEX USD/RUB | Banks buy USD | Banks sell USD | VCB transfer |
 |---|---|---|---|---|---|
+| 2026-12-25 | 82.0458 | n/a | n/a | n/a | 25,700 |
 | 2026-12-24 | 82.3316 | n/a | n/a | n/a | 25,770 |
 | 2026-12-23 | 82.7624 | n/a | 83.00 | 83.40 | 25,870 |
 | 2026-12-22 | 83.2114 | n/a | 83.30 | 83.55 | 25,900 |
