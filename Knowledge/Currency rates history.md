@@ -1,5 +1,5 @@
 ---
-date: 2026-12-28
+date: 2026-12-29
 type: note
 tags:
   - finance
@@ -28,6 +28,7 @@ never estimated.
 
 | Date | CBR USD/RUB | MOEX USD/RUB | Banks buy USD | Banks sell USD | VCB transfer |
 |---|---|---|---|---|---|
+| 2026-12-29 | 81.9726 | n/a | n/a | n/a | 25,760 |
 | 2026-12-28 | 81.9040 | n/a | 82.09 | 83.50 | 25,770 |
 | 2026-12-27 | 81.9040 | n/a | n/a | n/a | 25,720 |
 | 2026-12-26 | 81.9040 | n/a | 81.95 | 82.80 | 25,720 |
@@ -110,9 +111,9 @@ office detail lives in `/opt/data/cache/currency-rates/banks-<date>.json`.
 
 | Bank | Buy USD | Sell USD | Exchange points |
 |---|---|---|---|
-| Альфа-Банк | 82.85 | 82.10 | 51 |
-| Газпромбанк | 82.09 | 83.31 | n/a |
-| ПСБ | 82.49 | 81.09 | 29 |
-| Ак Барс Банк | 82.90 | 82.40 | 3 |
-| Экспобанк | 84.20 | 83.10 | 4 |
-| КАМКОМБАНК | 83.00 | 83.50 | 35 |
+| Альфа-Банк | n/a | n/a | n/a |
+| Газпромбанк | n/a | n/a | n/a |
+| ПСБ | n/a | n/a | n/a |
+| Ак Барс Банк | n/a | n/a | n/a |
+| Экспобанк | n/a | n/a | n/a |
+| КАМКОМБАНК | n/a | n/a | n/a |
