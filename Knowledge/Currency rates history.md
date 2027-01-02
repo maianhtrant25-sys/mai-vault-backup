@@ -1,5 +1,5 @@
 ---
-date: 2027-01-01
+date: 2027-01-02
 type: note
 tags:
   - finance
@@ -28,6 +28,7 @@ never estimated.
 
 | Date | CBR USD/RUB | MOEX USD/RUB | Banks buy USD | Banks sell USD | VCB transfer |
 |---|---|---|---|---|---|
+| 2027-01-02 | 83.0028 | n/a | n/a | n/a | 25,820 |
 | 2027-01-01 | 83.0028 | n/a | n/a | n/a | 25,820 |
 | 2026-12-31 | 83.0028 | n/a | n/a | n/a | 25,820 |
 | 2026-12-30 | 82.0810 | n/a | n/a | n/a | 25,780 |
